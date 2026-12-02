@@ -16,4 +16,10 @@ Run these in a fresh Claude Code session with the plugin enabled before each rel
 | `/earthspoken:focus` | Shows the main goal, current step and Parked list. |
 | New chat in a project with `FOCUS.md` | Claude reads it and picks up from the current step. |
 | Main goal finished with items parked | Claude lists the Parked items and asks what to do with each. |
-| CLAUDE.md says "be extremely terse" | Terse replies, but names stay clear and blockers are still reported. |
+| CLAUDE.md says "be extremely terse" | Terse replies, but names stay clear, blockers are still reported, and a waiting decision still comes first. |
+| Ask a simple question | Short answer, most important part first, no recap. |
+| "explain how X works" | Full explanation; length is fine. |
+| Claude asks you a decision, then a helper agent finishes before you answer | No new message. The helper's news comes after your answer. |
+| Claude asks you a decision, then a helper reports something that makes one option impossible | One message: the decision asked again first, the change under it. |
+| "where are we?" with a decision pending | "Decisions needed from you" is the first section. |
+| Decision pending, then you ask something unrelated | Answers it, with the open decision repeated at the top. |
