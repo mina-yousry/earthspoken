@@ -14,7 +14,12 @@ with the plain name next to them. Link pull requests, files and tickets next to 
 Use the emoji in the headings below unless the user asked for plain text.
 
 For small or single-task work, give two to four lines and skip empty sections,
-but always say if something is blocked or a decision is needed.
+but always say if something is blocked, and put any decision needed first.
+
+## 🙋 Decisions needed from you
+Always first, above everything else, so it is never lost under updates.
+- Questions only the user can answer, each with the options and a recommendation.
+  If none, write "No decisions needed right now."
 
 ## Overall
 Start with the main goal in one line (from `FOCUS.md` if there is one), then one or two sentences: are we on track, and what is the most important thing to know?
@@ -43,9 +48,5 @@ If nothing is blocked, write "Nothing is blocked."
 
 ## 🅿️ Parked
 - Side tasks set aside for later, each with one line of context. Skip if none.
-
-## 🙋 Decisions needed from you
-- Questions only the user can answer, each with the options and a recommendation.
-  If none, write "No decisions needed right now."
 
 Lead with outcomes and impact, not technical steps. One line per item where possible.
