@@ -22,18 +22,19 @@ No invented IDs, no made-up acronyms. You get clear names, and status updates an
 - **🏷️ Clear names, always.** Tasks, plan steps, helper agents and tests get descriptive names you'll recognise later.
   It keeps the IDs you and your project already use (ticket keys, your own numbered lists). It also follows your repo's branch and commit conventions.
 - **📋 Progress reports anyone can read.** Ask *"where are we?"* or run `/earthspoken:progress` to get:
+  - 🙋 **Decisions needed from you**: always first, with options and a recommendation
   - ✅ **Done**: described by the result, and whether it was tested, built only, or not verified
   - 🔄 **In progress**: how far along, and what "done" looks like
   - ⛔ **Blocked**: why, how to unblock it, and *who* should do it
   - ⚠️ **Risks**: anything that could break or slip, even if it's not blocking yet
   - ⏭️ **Next up**
   - 🅿️ **Parked**: side tasks set aside for later
-  - 🙋 **Decisions needed from you**: with options and a recommendation
 
   Small updates stay short: two to four lines, with empty sections skipped.
 - **🎯 Focused on the main task.** Side tasks go on a Parked list instead of pulling Claude off course, and nothing is dropped. After every detour Claude says the main goal and the next step. For work spread across chats, it can keep the goal and Parked list in `FOCUS.md` (only with your OK). Run `/earthspoken:focus` to set or show the main goal.
-- **✂️ Short, never incomplete.** No filler, but risks, blockers and decisions are never cut.
-- **🤝 Plays well with others.** If your CLAUDE.md or another style plugin asks for a different tone, that wins. Two rules always apply: clear names, and risks and blockers are never dropped.
+- **✂️ Say less, hide nothing that matters.** Claude rereads each message before sending and cuts what you don't need. The important part comes first; risks, blockers and decisions are never cut. Ask it to explain when you want the long version.
+- **🙋 Your decisions come first.** Anything you must decide or do sits at the top. While Claude waits on your answer it sends nothing else, even when helper agents or other chats report, so your decision never gets buried. Their news comes after you answer.
+- **🤝 Plays well with others.** If your CLAUDE.md or another style plugin asks for a different tone, that wins. Three rules always apply: clear names; risks, blockers and decisions are never dropped; and while Claude waits on your decision, it comes first and nothing else is sent.
 - **🔁 Always on.** The rules load at every session start and again after the conversation is compacted. Helper agents get a short version too.
 
 ## Install

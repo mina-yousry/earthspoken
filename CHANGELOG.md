@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0, and earthspoken-lite 1.2.0 (2026-12-02)
+
+- Say less, hide nothing that matters: Claude rereads each message once before sending and cuts what you don't need. The important part comes first. Risks, blockers and decisions are never cut. Longer answers only when you ask it to explain.
+- Decisions from you come first: anything you must decide or do goes at the top. While Claude is waiting on your answer, it sends nothing else, even when helper agents or other sessions report. It holds their news until you answer, unless the news changes the decision itself.
+- Progress report: "Decisions needed from you" is now the first section.
+- Helper agents keep their final reports short and put decisions first.
+
 ## earthspoken-lite 1.1.1 (2026-11-17)
 
 - Removed the `icon` field from `plugin.json`. Strict validation in CI rejected it as an unknown field. The icon still ships at `.claude-plugin/icon.png`, where the directory finds it.
